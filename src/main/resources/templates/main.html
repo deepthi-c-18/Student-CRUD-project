@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<div align="center">
+<h1>Student Details</h1>
+<a href="/add"><button>Add Student</button></a>
+<a href="/manage"><button>Manage Student Details</button></a>
+</div>
+<script th:if="${message}">
+alert("[[${message}]]");
+</script>
+</body>
+</html>
